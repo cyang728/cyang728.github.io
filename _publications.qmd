@@ -17,6 +17,13 @@ _filters/pubs-view.lua numbers the entries and builds the three pages.
 
 ```{=html}
 <div class="pub-item" data-kind="methods">
+<div class="ttl">Silence in the chart: who and what are we observing in clinically informative longitudinal electronic health record data</div>
+<div class="auth"><span class="me">C-H. Yang</span>, M. Salvatore, H. Lu, Z. Zhu, P.W.G. Tennant, X. Shi, L. Ohno-Machado, R. Khera, C.P. Gross, F. Li, B. Mukherjee</div>
+<div class="src"><em>Annals of Epidemiology</em>, 2026 · 110342</div>
+<div class="links"><a href="https://doi.org/10.1016/j.annepidem.2026.110342">Paper ↗</a></div>
+</div>
+
+<div class="pub-item" data-kind="methods">
 <div class="ttl">Meta-analysis of median survival times with inverse-variance weighting</div>
 <div class="auth">S. McGrath, <span class="me">C-H. Yang</span>, J. Kimmelman, O. Ozturk, R. Steele, A. Benedetti</div>
 <div class="src"><em>Statistics in Medicine</em>, 2026 · 45(8–9), e70533</div>
@@ -65,12 +72,6 @@ _filters/pubs-view.lua numbers the entries and builds the three pages.
 </div>
 
 <div class="pub-item" data-kind="methods">
-<div class="ttl">Silence in the chart: who and what are we observing in clinically informative longitudinal electronic health records data</div>
-<div class="auth"><span class="me">C-H. Yang</span>, M. Salvatore, H. Lu, Z. Zhu, P. Tennant, X. Shi, L. Ohno-Machado, R. Khera, C. Gross, F. Li, B. Mukherjee</div>
-<div class="src"><em>Annals of Epidemiology</em> <span class="tag">Major revision</span> · 2026</div>
-</div>
-
-<div class="pub-item" data-kind="methods">
 <div class="ttl">MCP-ModX: multiple comparison procedure and modeling with model-assisted covariate adjustment under missing outcomes</div>
 <div class="auth"><span class="me">C-H. Yang</span>, R. Lin</div>
 <div class="src"><em>Biometrical Journal</em> <span class="tag">Submitted</span> · 2026</div>
@@ -81,6 +82,13 @@ _filters/pubs-view.lua numbers the entries and builds the three pages.
 <div class="ttl">Recommendations for variable inclusion in causal mediation analysis</div>
 <div class="auth">Z. Zhu, H. Lu, <span class="me">C-H. Yang</span>, B. Mukherjee, F. Li</div>
 <div class="src"><em>American Journal of Epidemiology</em> <span class="tag">Submitted</span> · 2026</div>
+</div>
+
+<div class="pub-item" data-kind="methods">
+<div class="ttl">On the legitimacy of causal mediation analysis for environmental mixtures using latent exposure models</div>
+<div class="auth">H. Xu, <span class="me">C-H. Yang</span>, J. Boss, B.D.M. Tom, J.L. Warren, A.L. Cathey, J.D. Meeker, F. Li, B. Mukherjee</div>
+<div class="src"><em>The Annals of Applied Statistics</em> <span class="tag">Submitted</span> · 2026 · arXiv 2612.09334</div>
+<div class="links"><a href="https://arxiv.org/abs/2612.09334">arXiv ↗</a></div>
 </div>
 ```
 
