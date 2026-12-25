@@ -493,17 +493,8 @@ c100.7 8.3 195.3 44 280 108 55.3 42 101.7 93 139 153l9 14c2.7-4 5.7-8.7 9-14
   inference = &lt;i&gt;&quot;none&quot;&lt;/i&gt;,
   pairwise_control = list(n_starts = 1)
 )&lt;/pre&gt;&lt;/article&gt;&lt;/div&gt;&lt;/section&gt;
-&lt;footer&gt;&lt;div&gt;&lt;button id=&quot;csv&quot; style=&quot;margin-right:18px;font-size:12px&quot;&gt;Results (.csv) ↓&lt;/button&gt;&lt;a href=&quot;https://cran.r-project.org/package=CIMEHR&quot;&gt;CIMEHR 0.3.0 ↗︎&lt;/a&gt;&lt;a href=&quot;https://arxiv.org/abs/2602.15374&quot;&gt;Methods paper ↗︎&lt;/a&gt;&lt;/div&gt;&lt;span&gt;1,000 simulation runs per scenario&lt;/span&gt;&lt;/footer&gt;
+&lt;footer&gt;&lt;div&gt;&lt;a href=&quot;https://cran.r-project.org/package=CIMEHR&quot;&gt;CIMEHR 0.3.0 ↗︎&lt;/a&gt;&lt;a href=&quot;https://arxiv.org/abs/2602.15374&quot;&gt;Methods paper ↗︎&lt;/a&gt;&lt;/div&gt;&lt;span&gt;1,000 simulation runs per scenario&lt;/span&gt;&lt;/footer&gt;
 &lt;/main&gt;&lt;script&gt;
-document.getElementById(&quot;csv&quot;).onclick=()=&gt;{
-const rows=[[&quot;shared_random_effect&quot;,&quot;sigma&quot;,&quot;delta&quot;,&quot;runs&quot;,&quot;method&quot;,&quot;true_beta&quot;,&quot;mean_estimate&quot;,&quot;signed_bias&quot;,&quot;absolute_bias&quot;,&quot;mcse&quot;,&quot;fitted_minus_midyear_mean_without_obesity&quot;,&quot;fitted_minus_midyear_mean_with_obesity&quot;,&quot;mcse_without_obesity&quot;,&quot;mcse_with_obesity&quot;,&quot;latent_shift_ever_tested_without_obesity&quot;,&quot;latent_shift_ever_tested_with_obesity&quot;,&quot;latent_shift_ever_tested_difference&quot;,&quot;latent_shift_per_test_without_obesity&quot;,&quot;latent_shift_per_test_with_obesity&quot;,&quot;latent_shift_per_test_difference&quot;]];
-for(const [key,r] of Object.entries(data)){
-const [fa,s,d]=key.split(&#x27;-&#x27;);
-const method=[&#x27;LMM&#x27;,&#x27;Summary-Median&#x27;,&#x27;Liang&#x27;,&#x27;IIRR&#x27;,&#x27;EHRJoint&#x27;,&#x27;CIMEHR&#x27;];
-for(let i=0;i&lt;6;i++) rows.push([fa,s/10,d/10,1000,method[i],0.2,r.m[i],r.b[i],Math.abs(r.b[i]),r.mcse[i],...(i&lt;2?[r.g[i*6],r.g[i*6+1],r.g[i*6+3],r.g[i*6+4]]:[&#x27;&#x27;,&#x27;&#x27;,&#x27;&#x27;,&#x27;&#x27;]),...r.g.slice(12,15),...r.g.slice(18,21)]);
-}
-const a=document.createElement(&#x27;a&#x27;),url=URL.createObjectURL(new Blob([rows.map(row=&gt;row.join(&#x27;,&#x27;)).join(&#x27;\n&#x27;)],{type:&#x27;text/csv&#x27;}));a.href=url;a.download=&#x27;HbA1c-simulation-results.csv&#x27;;a.click();setTimeout(()=&gt;URL.revokeObjectURL(url),2500)
-};
 const copyBtn=document.getElementById(&#x27;copy&#x27;);
 copyBtn.onclick=async()=&gt;{let t=[&#x27;library(CIMEHR)&#x27;,...Array.from(document.querySelectorAll(&#x27;pre&#x27;),e=&gt;e.innerText)].join(&#x27;\n\n&#x27;);
 try{await navigator.clipboard.writeText(t)}catch(e){const a=document.createElement(&quot;textarea&quot;);a.value=t;document.body.appendChild(a);a.select();const ok=document.execCommand(&#x27;copy&#x27;);a.remove();if(!ok){copyBtn.textContent=&#x27;Select code to copy&#x27;;return}}
