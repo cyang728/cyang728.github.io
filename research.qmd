@@ -19,6 +19,16 @@ toc: false
 <li><span class="key key-ring"></span>visits without measurement</li>
 </ul>
 </figure>
+<style>
+.research-section.a1 .fig-plot{margin-inline:auto}.research-section.a1 .fig-key{justify-content:center}.research-section.a1 .hba1c-demo{display:flex;width:fit-content;max-width:100%;background:var(--yale);color:white!important;border-radius:5px;padding:11px 17px;gap:11px;margin:0 auto 1.35rem;font:600 15px/1.45 var(--sans);transition:background .18s}
+.research-section.a1 .hba1c-demo:hover{background:var(--yale-hover)}
+.research-section.a1 .hba1c-demo:hover span{text-decoration:none}
+.research-section.a1 .hba1c-demo span:last-child{font-size:19px;line-height:1}
+.research-section.a1 .hba1c-demo:focus-visible{outline:3px solid var(--area-1);outline-offset:4px}
+@media(max-width:480px){.research-section.a1 .hba1c-demo{font-size:13px;gap:7px;padding:11px 10px;width:100%;justify-content:center}}
+@media(max-width:355px){.research-section.a1 .hba1c-demo svg{display:none}}
+</style>
+<a class="hba1c-demo" href="hba1c-simulation.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 7h4m5 0h9M3 17h9m5 0h4"/><circle cx="9.5" cy="7" r="2.5"/><circle cx="14.5" cy="17" r="2.5"/></svg><span>Explore the HbA1c simulation</span><span aria-hidden="true">→</span></a>
 <p>EHRs record laboratory values as a byproduct of routine clinical care. We raise awareness that longitudinal biomarker data in EHRs arise through two stages:</p>
 <ul>
 <li><strong>Visit process</strong> — determines whether and how often a patient has an outpatient visit, potentially inducing <em>informative presence</em> (IP).</li>
