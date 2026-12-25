@@ -45,14 +45,14 @@ _filters/pubs-view.lua numbers the entries and builds the three pages.
 </div>
 
 <div class="pub-item" data-kind="applications">
-<div class="ttl">Prospective phase II clinical trial of molecular glioblastoma (historical grade 2 and 3 IDH-wildtype gliomas): preliminary novel exploratory analyses</div>
+<div class="ttl">Prospective phase II clinical trial of molecular glioblastoma (historical grade 2 and 3 IDH wildtype gliomas) preliminary novel exploratory analyses: treatment intensification, margin reduction and epigenetic stratified outcomes with radiation therapy and chemotherapy</div>
 <div class="auth">D.N. Yeboa, B.T. Whitfield, R. Lin, … <span class="me">C-H. Yang</span>, … J.T. Huse</div>
-<div class="src"><em>Journal of Neuro-Oncology</em>, 2026 · 176(1), 1–11</div>
+<div class="src"><em>Journal of Neuro-Oncology</em>, 2026 · 176(1), 72</div>
 <div class="links"><a href="https://doi.org/10.1007/s11060-025-05269-6">Paper ↗</a></div>
 </div>
 
 <div class="pub-item" data-kind="methods">
-<div class="ttl">Prediction-based inference in electronic health record (EHR)-linked biobanks</div>
+<div class="ttl">Prediction-based inference in electronic health record (EHR)-linked biobanks with clinically informative outcomes</div>
 <div class="auth">X. Chen, <span class="me">C-H. Yang</span>, Z. Wu, B. Mukherjee</div>
 <div class="src"><em>Statistics in Medicine</em> <span class="tag">Revised &amp; resubmitted</span> · 2026 · arXiv 2603.14356</div>
 <div class="links"><a href="https://arxiv.org/abs/2603.14356">arXiv ↗</a></div>
@@ -96,7 +96,7 @@ _filters/pubs-view.lua numbers the entries and builds the three pages.
 
 ```{=html}
 <div class="pub-item" data-kind="methods">
-<div class="ttl">Dose exploration, monitoring, and optimization using biological and clinical outcomes</div>
+<div class="ttl">DEMO: Dose exploration, monitoring, and optimization using biological and clinical outcomes</div>
 <div class="auth"><span class="me">C-H. Yang</span>, P.F. Thall, R. Lin</div>
 <div class="src"><em>The Annals of Applied Statistics</em>, 2025 · 19(4), 2599–2617</div>
 <div class="links"><a href="https://doi.org/10.1214/25-AOAS2099">Paper ↗</a> <a href="https://github.com/ruitaolin/DEMO">Code ↗</a></div>
@@ -114,7 +114,7 @@ _filters/pubs-view.lua numbers the entries and builds the three pages.
 
 ```{=html}
 <div class="pub-item" data-kind="methods">
-<div class="ttl">On the relative conservativeness of the Bayesian logistic regression method in oncology dose-finding studies</div>
+<div class="ttl">On the relative conservativeness of Bayesian logistic regression method in oncology dose-finding studies</div>
 <div class="auth"><span class="me">C-H. Yang</span>, G. Cheng, R. Lin</div>
 <div class="src"><em>Pharmaceutical Statistics</em>, 2024 · 23(4), 585–594</div>
 <div class="links"><a href="https://doi.org/10.1002/pst.2364">Paper ↗</a></div>

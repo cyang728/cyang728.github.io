@@ -135,7 +135,7 @@ toc: false
 <li class="pub">
 <span class="num">04</span>
 <div>
-<div class="t">Dose exploration, monitoring, and optimization using biological and clinical outcomes</div>
+<div class="t">DEMO: Dose exploration, monitoring, and optimization using biological and clinical outcomes</div>
 <div class="meta"><span class="venue">Annals of Applied Statistics</span> · 2025 · 19(4), 2599–2617 · with P.F. Thall, R. Lin</div>
 <div class="links"><a href="https://doi.org/10.1214/25-AOAS2099">Paper ↗</a> <a href="https://github.com/ruitaolin/DEMO">Code ↗</a></div>
 </div>
