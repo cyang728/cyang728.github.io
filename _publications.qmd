@@ -159,6 +159,7 @@ _filters/pubs-view.lua numbers the entries and builds the three pages.
 
 ```{=html}
 <ul class="talk-list">
+<li><strong>Oral</strong> — Joint modeling of longitudinal EHR data with shared random effects for informative visiting and observation processes. <span class="where">ENAR 2027 Spring Meeting, Boston, MA.</span> <span class="when">Mar 2027</span></li>
 <li><strong>Oral</strong> — Joint modeling of longitudinal EHR data with shared random effects for informative visiting and observation processes. <span class="where">Joint Statistical Meetings, Boston, MA.</span> <span class="when">Aug 2026</span></li>
 <li><strong>Invited seminar</strong> — A joint modeling approach for longitudinal EHR data with informative visiting and observation processes. <span class="where">Penn Medicine, University of Pennsylvania, Philadelphia, PA.</span> <span class="when">Mar 2026</span></li>
 <li><strong>Invited seminar</strong> — A joint modeling approach for longitudinal EHR data with informative visiting and observation processes. <span class="where">Yale Public Health Data Science &amp; Data Equity Seminar, New Haven, CT.</span> <span class="when">Jan 2026</span></li>

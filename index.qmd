@@ -86,6 +86,7 @@ toc: false
 <div class="rail-block">
 <div class="rail-h">News</div>
 <ul class="news">
+<li><span class="date">Mar 2027</span><span class="what">Upcoming oral presentation on CIMEHR at the ENAR 2027 Spring Meeting, Boston.</span></li>
 <li><span class="date">Aug 2026</span><span class="what">Oral presentation at the Joint Statistical Meetings, Boston.</span></li>
 <li><span class="date">Mar 2026</span><span class="what">Invited seminar at Penn Medicine, University of Pennsylvania.</span></li>
 <li><span class="date">Jan 2026</span><span class="what">Invited talk at the Yale Public Health Data Science &amp; Data Equity Seminar.</span></li>
