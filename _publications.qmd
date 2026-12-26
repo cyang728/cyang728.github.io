@@ -159,8 +159,8 @@ _filters/pubs-view.lua numbers the entries and builds the three pages.
 
 ```{=html}
 <ul class="talk-list">
-<li><strong>Oral</strong> — Joint modeling of longitudinal EHR data with shared random effects for informative visiting and observation processes. <span class="where">ENAR 2027 Spring Meeting, Boston, MA.</span> <span class="when">Mar 2027</span></li>
-<li><strong>Oral</strong> — Joint modeling of longitudinal EHR data with shared random effects for informative visiting and observation processes. <span class="where">Joint Statistical Meetings, Boston, MA.</span> <span class="when">Aug 2026</span></li>
+<li><strong>Oral</strong> — Joint modeling of longitudinal EHR data with shared random effects for informative visiting and observation processes. <span class="where"><a href="https://www.enar.org/2027-preliminary-program-agenda#:~:text=Cheng%2DHan%20Yang%2C%20Yale%20University">ENAR Spring Meeting</a>, Boston, MA.</span> <span class="when">Mar 2027</span></li>
+<li><strong>Oral</strong> — Joint modeling of longitudinal EHR data with shared random effects for informative visiting and observation processes. <span class="where"><a href="https://ww3.aievolution.com/JSMAnnual2026/Events/viewEv?ev=7769">Joint Statistical Meetings (JSM)</a>, Boston, MA.</span> <span class="when">Aug 2026</span></li>
 <li><strong>Invited seminar</strong> — A joint modeling approach for longitudinal EHR data with informative visiting and observation processes. <span class="where">Penn Medicine, University of Pennsylvania, Philadelphia, PA.</span> <span class="when">Mar 2026</span></li>
 <li><strong>Invited seminar</strong> — A joint modeling approach for longitudinal EHR data with informative visiting and observation processes. <span class="where">Yale Public Health Data Science &amp; Data Equity Seminar, New Haven, CT.</span> <span class="when">Jan 2026</span></li>
 <li><strong>Poster</strong> — Dose-finding design guided by early biological mediators and clinical outcomes. <span class="where">ASA Biopharmaceutical Section Regulatory-Industry Statistics Workshop, Rockville, MD.</span> <span class="when">Sep 2025</span></li>

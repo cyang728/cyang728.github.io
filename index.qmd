@@ -86,8 +86,8 @@ toc: false
 <div class="rail-block">
 <div class="rail-h">News</div>
 <ul class="news">
-<li><span class="date">Mar 2027</span><span class="what">Upcoming oral presentation on CIMEHR at the ENAR 2027 Spring Meeting, Boston.</span></li>
-<li><span class="date">Aug 2026</span><span class="what">Oral presentation at the Joint Statistical Meetings, Boston.</span></li>
+<li><span class="date">Mar 2027</span><span class="what">Upcoming oral presentation at the <a href="https://www.enar.org/2027-preliminary-program-agenda#:~:text=Cheng%2DHan%20Yang%2C%20Yale%20University">ENAR Spring Meeting</a> in Boston.</span></li>
+<li><span class="date">Aug 2026</span><span class="what">Oral presentation at the <a href="https://ww3.aievolution.com/JSMAnnual2026/Events/viewEv?ev=7769">Joint Statistical Meetings (JSM)</a> in Boston.</span></li>
 <li><span class="date">Mar 2026</span><span class="what">Invited seminar at Penn Medicine, University of Pennsylvania.</span></li>
 <li><span class="date">Jan 2026</span><span class="what">Invited talk at the Yale Public Health Data Science &amp; Data Equity Seminar.</span></li>
 <li><span class="date">Dec 2025</span><span class="what">DEMO published in <em>Annals of Applied Statistics</em>.</span></li>
